@@ -68,4 +68,4 @@ The analysis covers approximately one month of seismic activity. Differences in 
 
 ## Acknowledgments
 
-USGS for providing publicly accessible earthquake data, and ChatGPT for assistance with code development, debugging, documentation and report preparation.
+USGS for providing publicly accessible earthquake data. I also acknowledge the feedback provided by Dr. Meenakshi Nerolu as it deeply informed how I approached this project.
